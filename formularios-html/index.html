@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Aula 3</h1>
+    <h2>continuando com tags estruturais</h2>
+    <form action="">
+        <h2>Cadastro Pessoal</h2>
+        <p>Diga o seu nome: </p>
+        <label for="nome_sobrenome">Nome e Sobrenome:</label>
+        <input type="text" name="nome_sobrenome" placeholder="Nome Sobrenome">
+        
+        <p>Selecione seu gênero:</p>
+
+        <input type="radio" name="gênero" value="M"/>
+        <label for="gênero">Masculino</label>
+        <input type="radio" name="gênero" value="F"/>
+        <label for="gênero">Feminino</label>
+        <input type="radio" name="gênero" value="O"/>
+        <label for="gênero">Outro</label>
+        
+        <p>Selecione quais  meios de transportes você utilize:</p>
+        
+        <input type="checkbox" name="transportes" value="carro"/>
+        <label for="transportes">Carro</label> <br>
+        <input type="checkbox" name="transportes" value="metro"/>
+        <label for="transportes">Metrô</label> <br>
+        <input type="checkbox" name="transportes" value="onibus"/>
+        <label for="transportes">Ônibus</label> <br>
+        <input type="checkbox" name="transportes" value="bicicleta"/>
+        <label for="transportes">Bicicleta</label>
+
+        <p>Selecione seu tamanho de camisa:</p>
+        <select name="tamanho">
+            <option value="g">Grande</option>
+            <option value="m">Média</option>
+            <option value="p">Pequena</option>
+        </select>
+
+        <br><br>
+
+        <textarea name="opiniao" placeholder="Digite sua opinião"></textarea>
+
+        <br><br>
+
+        <fieldset>
+            <legend>Aceite os termos</legend>
+            <input type="checkbox" name="aceite" value="ok" required>
+            <label for="aceite">Aceite os termos!</label>
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpar</button>
+
+    </form>
+
+    <br>
+    <img src="img/furao.png" alt="furão" width="300px">
+</body>
+</html>
